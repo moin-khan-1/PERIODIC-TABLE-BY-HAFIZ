@@ -1,0 +1,486 @@
+#title {
+    /* border: solid 1px blue; */
+    width: 1000px;
+    margin: 10px auto;
+    text-align: center;
+    padding-bottom: none;
+}
+
+#titlea {
+    /* border: solid 1px rgb(14, 14, 24); */
+    display: inline-block;
+    padding: 0px 20px 0px 20px;
+    margin-left: 30px;
+}
+
+#title1 {
+    display: inline-block;
+    text-align: center;
+    font-style: oblique;
+    font-size: 30PX;
+    /* padding: 30px 20px -20px 20px; */
+    color: purple;
+    /* background-color: rgb(220, 252, 252); */
+}
+
+#title2 {
+    display: inline-block;
+    text-align: center;
+    font-style: oblique;
+    font-size: 30PX;
+    /* padding: 30px 20px -20px 20px; */
+    color: purple;
+    /* background-color: rgb(220, 252, 252); */
+}
+
+#title3 {
+    display: inline-block;
+    text-align: center;
+    font-style: oblique;
+    font-size: 30PX;
+    /* padding: 30px 20px -20px 20px; */
+    color: rgb(215, 215, 40);
+    /* background-color: rgb(220, 252, 252); */
+}
+
+#title4 {
+    display: inline-block;
+    text-align: center;
+    font-style: oblique;
+    font-size: 30PX;
+    /* padding: 30px 20px -20px 20px; */
+    color: rgb(215, 215, 40);
+    /* background-color: rgb(220, 252, 252); */
+}
+
+#title5 {
+    display: inline-block;
+    text-align: center;
+    font-style: oblique;
+    font-size: 30PX;
+    /* padding: 30px 20px -20px 20px; */
+    color: orange;
+    /* background-color: rgb(220, 252, 252); */
+}
+
+#title6 {
+    display: inline-block;
+    text-align: center;
+    font-style: oblique;
+    font-size: 30PX;
+    /* padding: 30px 20px -20px 20px; */
+    color: orange;
+    /* background-color: rgb(220, 252, 252); */
+}
+
+#titleb {
+    /* border: solid 1px rgb(14, 14, 24); */
+    display: inline-block;
+    padding: 0px 20px 0px 20px;
+}
+
+#title7 {
+    display: inline-block;
+    text-align: center;
+    font-style: oblique;
+    font-size: 30PX;
+    /* padding: 30px 20px -20px 20px; */
+    color: rgb(3, 151, 210);
+    /* background-color: rgb(220, 252, 252); */
+}
+
+#title8 {
+    display: inline-block;
+    text-align: center;
+    font-style: oblique;
+    font-size: 30PX;
+    /* padding: 30px 20px -20px 20px; */
+    color: rgb(3, 151, 210);
+    /* background-color: rgb(220, 252, 252); */
+}
+
+#title9 {
+    display: inline-block;
+    text-align: center;
+    font-style: oblique;
+    font-size: 30PX;
+    /* padding: 30px 20px -20px 20px; */
+    color: red;
+    /* background-color: rgb(220, 252, 252); */
+}
+
+#title10 {
+    display: inline-block;
+    text-align: center;
+    font-style: oblique;
+    font-size: 30PX;
+    /* padding: 30px 20px -20px 20px; */
+    color: red;
+    /* background-color: rgb(220, 252, 252); */
+}
+
+#title11 {
+    display: inline-block;
+    text-align: center;
+    font-style: oblique;
+    font-size: 30PX;
+    /* padding: 30px 20px -20px 20px; */
+    color: lightgreen;
+    /* background-color: rgb(220, 252, 252); */
+}
+
+#title12 {
+    display: inline-block;
+    text-align: center;
+    font-style: oblique;
+    font-size: 30PX;
+    /* padding: 30px 20px -20px 20px; */
+    color: lightgreen;
+    /* background-color: rgb(220, 252, 252); */
+}
+
+#title13 {
+    display: inline-block;
+    text-align: center;
+    font-style: oblique;
+    font-size: 30PX;
+    /* padding: 30px 20px -20px 20px; */
+    color: rgb(3, 151, 210);
+    /* background-color: rgb(220, 252, 252); */
+}
+
+#title14 {
+    display: inline-block;
+    text-align: center;
+    font-style: oblique;
+    font-size: 30PX;
+    /* padding: 30px 20px -20px 20px; */
+    color: rgb(3, 151, 210);
+    /* background-color: rgb(220, 252, 252); */
+}
+
+#titlec {
+    /* border: solid 1px rgb(14, 14, 24); */
+    display: inline-block;
+    padding: 0px 20px 0px 20px;
+}
+
+#title15 {
+    display: inline-block;
+    text-align: center;
+    font-style: oblique;
+    font-size: 30PX;
+    /* padding: 30px 20px -20px 20px; */
+    color: gray;
+    /* background-color: rgb(220, 252, 252); */
+}
+
+#title16 {
+    display: inline-block;
+    text-align: center;
+    font-style: oblique;
+    font-size: 30PX;
+    /* padding: 30px 20px -20px 20px; */
+    color: rgb(70, 69, 69);
+    /* background-color: rgb(220, 252, 252); */
+}
+
+#title17 {
+    display: inline-block;
+    text-align: center;
+    font-style: oblique;
+    font-size: 30PX;
+    /* padding: 30px 20px -20px 20px; */
+    color: rgb(253, 85, 113);
+    /* background-color: rgb(220, 252, 252); */
+}
+
+#title18 {
+    display: inline-block;
+    text-align: center;
+    font-style: oblique;
+    font-size: 30PX;
+    /* padding: 30px 20px -20px 20px; */
+    color: skyblue;
+    /* background-color: rgb(220, 252, 252); */
+}
+
+#title19 {
+    display: inline-block;
+    text-align: center;
+    font-style: oblique;
+    font-size: 30PX;
+    /* padding: 30px 20px -20px 20px; */
+    color: green;
+    /* background-color: rgb(220, 252, 252); */
+}
+
+#container {
+    /* border: 2px solid red; */
+    width: 970px;
+    margin-top: 0%;
+    margin: 10px auto;
+    /* background-color: rgb(240, 255, 255); */
+}
+
+
+td {
+    /* border: 1px solid black; */
+    height: 40px;
+    width: 45px;
+
+}
+
+td>H6:last-of-type {
+    font-size: 7px;
+}
+
+#emty {
+    border: none;
+    text-align: center;
+    /* padding: -3px; */
+    height: 10px;
+    width: 20px;
+}
+
+#emty1 {
+    border: none;
+    text-align: end;
+}
+
+#emtya {
+    /* color: white;
+    background-color: blueviolet; */
+    border: none;
+    text-align: center;
+    margin: -5%;
+    padding: 1%;
+    height: 18px;
+    /* width: 20px; */
+}
+
+#color {
+    color: white;
+    background-color: purple;
+}
+
+#color1 {
+    color: white;
+    background-color: green;
+}
+
+#emty2 {
+    border: none;
+    text-align: end;
+}
+
+#emtyc {
+    border: none;
+    text-align: center;
+    margin: -5%;
+    padding: 1%;
+    height: 18px;
+}
+
+#colorthird3 {
+    color: white;
+    background-color: rgb(215, 215, 40);
+}
+
+#colorthird4 {
+    color: white;
+    background-color: orange;
+}
+
+#colorthird5 {
+    color: white;
+    background-color: gray;
+}
+
+#colorthird6 {
+    color: white;
+    background-color: rgb(253, 85, 113);
+}
+
+/* #colorthird7 {
+    color: white;
+    /* background-color: rgb(238, 10, 10); */
+
+
+/* #colorthird8 {
+    color: white;
+    background-color: rgb(238, 10, 10);
+} */
+
+/* #colorthird9 {
+    color: white;
+    background-color: skyblue;
+} */
+
+#emtyb {
+    border: none;
+    text-align: end;
+}
+
+#emty3 {
+    border: none;
+    text-align: center;
+}
+
+#emtyd {
+    border: none;
+    text-align: center;
+    margin: -5%;
+    padding: 1%;
+    height: 18px;
+}
+
+/* #colorthird3 {
+    color: white;
+    background-color: rgb(215, 215, 40);
+} */
+
+/* #colorthird4 {
+    color: white;
+    background-color: orange;
+} */
+
+#colorthird13 {
+    color: white;
+    background-color: rgb(70, 69, 69);
+}
+
+/* #colorthird6 {
+    color: white;
+    background-color: rgb(253, 85, 113);
+} */
+
+/* #colorthird6 {
+    color: white;
+    background-color: rgb(238, 10, 10);
+} */
+
+/* #colorthird6 {
+    color: white;
+    background-color: rgb(238, 10, 10);
+} */
+
+#colorthird9 {
+    color: white;
+    background-color: skyblue;
+}
+
+#emtyb {
+    border: none;
+    text-align: end;
+}
+
+#emty3 {
+    border: none;
+    text-align: center;
+}
+
+#emty4 {
+    border: none;
+    text-align: end;
+}
+
+#emtye {
+    border: none;
+    text-align: center;
+    margin: -5%;
+    padding: 1%;
+    height: 18px;
+}
+
+#color21 {
+    color: white;
+    background-color: rgb(3, 151, 210);
+}
+
+#emty5 {
+    border: none;
+    text-align: end;
+}
+
+#emtyf {
+    border: none;
+    text-align: center;
+    margin: -5%;
+    padding: 1%;
+    height: 18px;
+}
+
+#emty6 {
+    border: none;
+    text-align: end;
+}
+
+#emtyg {
+    border: none;
+    text-align: center;
+    margin: -5%;
+    padding: 1%;
+    height: 18px;
+}
+
+#color57 {
+    color: white;
+    background-color: red;
+}
+
+#emty7 {
+    border: none;
+    text-align: end;
+}
+
+#emtyh {
+    border: none;
+    text-align: center;
+    margin: -5%;
+    padding: 1%;
+    height: 18px;
+}
+
+#color89 {
+    color: white;
+    background-color: lightgreen;
+}
+
+#nine {
+    height: 20px;
+    width: 20px;
+    border: none;
+}
+
+#ten {
+    border: none;
+}
+
+#emtyi {
+    border: none;
+    text-align: center;
+    margin: -5%;
+    padding: 1%;
+    height: 18px;
+}
+
+#eleven {
+    border: none;
+}
+
+#emtyj {
+    border: none;
+    text-align: center;
+    margin: -5%;
+    padding: 1%;
+    height: 18px;
+}
+
+#moin {
+    color: rgb(165, 75, 75);
+}
+
+a {
+    text-decoration: none;
+}
